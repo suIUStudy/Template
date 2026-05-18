@@ -24,3 +24,19 @@ dist-ssr
 *.sw?
 # .claude/ intentionally tracked for agents and skills
 ~/
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# MCP local config (contains secrets)
+.mcp.json
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel
+
+# Supabase
+supabase/.branches
+supabase/.temp
